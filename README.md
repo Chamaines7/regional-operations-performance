@@ -8,6 +8,7 @@ How are locations performing against sales targets, and where might staffing cov
 
 ## Dashboard preview
 
+![Regional Operations Performance Dashboard](dashboard-preview.png)
 
 ## Data and tools
 
@@ -32,3 +33,4 @@ The data is simulated and aggregated weekly. It can show patterns to investigate
 
 ## Files
 
+[Download the Power BI report](Operations Performance Portfolio.pbix)
