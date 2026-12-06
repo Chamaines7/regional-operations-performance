@@ -33,4 +33,4 @@ The data is simulated and aggregated weekly. It can show patterns to investigate
 
 ## Files
 
-[Download the Power BI report](Operations Performance Portfolio.pbix)
+[Download the Power BI report](Operations%20Performance%20Portfolio.pbix)
